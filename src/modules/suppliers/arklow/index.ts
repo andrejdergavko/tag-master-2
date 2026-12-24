@@ -6,7 +6,7 @@ const arklow: SupplierDTO = {
   id: SupplierId.ARKLOW,
   name: 'Арклов',
   code: 'ARK',
-  emails: ['info@ussrauto.by'],
+  emails: ['info@ussrauto.by', 'levin@arklow.by'],
   masks: [ttnVerticalMask],
   icon: {
     src: logo,
